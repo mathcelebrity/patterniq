@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PatternIQ™ Core Specification v1.0</title>
+  <meta name="description" content="PatternIQ™ Core Specification v1.0 defines a deterministic framework for mathematical pattern recognition using trigger signals, pattern classification, and standard strategies.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://www.mathcelebrity.com/patterniq/spec/v1.0">
+<meta name="patterniq:spec-version" content="1.0">
+
+ 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "PatternIQ™ Core Specification v1.0",
+  "alternativeHeadline": "A Framework for Mathematical Pattern Recognition",
+  "description": "PatternIQ™ Core Specification v1.0 defines a deterministic, explainable framework for mathematical pattern recognition using trigger signals, pattern classification, and standard strategies aligned with educational standards.",
+  "author": {
+    "@type": "Organization",
+    "name": "MathCelebrity, Inc.",
+    "url": "https://www.mathcelebrity.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "MathCelebrity, Inc.",
+    "url": "https://www.mathcelebrity.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.mathcelebrity.com/images/logo.png"
+    }
+  },
+  "datePublished": "2025-12-19",
+  "dateModified": "2025-12-19",
+  "inLanguage": "en-US",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://www.mathcelebrity.com/patterniq/spec/v1.0"
+  },
+  "keywords": [
+    "PatternIQ",
+    "mathematical pattern recognition",
+    "math education standards",
+    "Common Core structure",
+    "educational framework",
+    "deterministic learning model"
+  ],
+  "articleSection": [
+    "Scope and Purpose",
+    "Terminology",
+    "PatternIQ Model",
+    "Pattern Taxonomy",
+    "Measurement and Metrics",
+    "Educational Standards Alignment",
+    "Versioning and Governance",
+    "Conformance"
+  ],
+  "isAccessibleForFree": true,
+  "license": "https://www.mathcelebrity.com/patterniq/license"
+}
+</script>
+
+</head>
+
+<style>
+/* ===============================
+   PatternIQ™ Core Specification
+   Subtle Standards Styling
+   =============================== */
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+               Roboto, Helvetica, Arial, sans-serif;
+  color: #1f2933;
+  background-color: #ffffff;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+.patterniq-spec {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+}
+
+/* Headings */
+
+.patterniq-spec h1 {
+  font-size: 2.1rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.patterniq-spec h2 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin-top: 2.5rem;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 0.25rem;
+}
+
+.patterniq-spec h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+}
+
+/* Header block */
+
+.patterniq-spec header p {
+  margin: 0.25rem 0;
+  font-size: 0.95rem;
+  color: #374151;
+}
+
+.patterniq-spec header hr {
+  margin-top: 1.5rem;
+  border: none;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* Paragraphs */
+
+.patterniq-spec p {
+  margin: 0.75rem 0;
+  font-size: 1rem;
+}
+
+/* Lists */
+
+.patterniq-spec ul,
+.patterniq-spec ol {
+  margin: 0.75rem 0 0.75rem 1.5rem;
+}
+
+.patterniq-spec li {
+  margin: 0.4rem 0;
+}
+
+/* Definition-style emphasis */
+
+.patterniq-spec strong {
+  font-weight: 600;
+}
+
+/* Example pattern block */
+
+.patterniq-spec h3 + p {
+  margin-top: 0.5rem;
+}
+
+/* Sections */
+
+.patterniq-spec section {
+  margin-bottom: 1.5rem;
+}
+
+/* Footer */
+
+.patterniq-spec footer {
+  margin-top: 3rem;
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.patterniq-spec footer hr {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin-bottom: 1rem;
+}
+
+/* Links (minimal) */
+
+.patterniq-spec a {
+  color: #1f4fd8;
+  text-decoration: none;
+}
+
+.patterniq-spec a:hover {
+  text-decoration: underline;
+}
+
+/* Print-friendly */
+
+@media print {
+  body {
+    background: #ffffff;
+  }
+
+  .patterniq-spec {
+    padding: 1.5rem;
+  }
+
+  a {
+    color: #000000;
+    text-decoration: none;
+  }
+}
+
+.patterniq-spec header h1::after {
+  content: "Specification";
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #6b7280;
+  margin-top: 0.25rem;
+}
+
+</style>
+
+<body>
+
+<article class="patterniq-spec">
+
+  <header>
+    <h1>PatternIQ™ Core Specification v1.0</h1>
+    <h2>A Framework for Mathematical Pattern Recognition</h2>
+
+    <p><strong>Status:</strong> Public Draft (Normative)</p>
+    <p><strong>Version:</strong> 1.0</p>
+    <p><strong>Publication Date:</strong> December 19, 2025</p>
+    <p><strong>Maintained by:</strong> MathCelebrity, LLC.</p>
+    <hr>
+  </header>
+
+  <section id="scope">
+    <h2>1. Scope and Purpose</h2>
+    <p>
+      PatternIQ™ is a cognitive framework designed to formalize how mathematical problems
+      are recognized, classified, and solved through structural pattern recognition.
+      The framework defines a deterministic method for identifying <em>trigger signals</em>,
+      mapping them to <em>mathematical patterns</em>, and applying <em>standard strategies</em>
+      that transfer across domains.
+    </p>
+    <p>
+      PatternIQ™ does <strong>not</strong> define curriculum sequence, content pacing,
+      or assessment grading. It is intended to operate on top of existing educational
+      standards and curricula.
+    </p>
+  </section>
+
+  <section id="terminology">
+    <h2>2. Terminology (Normative)</h2>
+
+    <p><strong>Trigger Signal</strong><br>
+      An observable linguistic, symbolic, or structural indicator within a problem
+      that suggests an underlying mathematical pattern.
+    </p>
+
+    <p><strong>Pattern</strong><br>
+      A generalized mathematical structure that governs the form and solution behavior
+      of a class of problems.
+    </p>
+
+    <p><strong>Standard Strategy</strong><br>
+      A reliable, repeatable method used to solve problems belonging to a recognized pattern.
+    </p>
+
+    <p><strong>Transfer Domain</strong><br>
+      A mathematical or real-world context in which the same pattern and strategy apply.
+    </p>
+
+    <p><strong>Pattern Code</strong><br>
+      A unique identifier assigned to each defined pattern (e.g., NUM-ABS-01).
+    </p>
+  </section>
+
+  <section id="model">
+    <h2>3. The PatternIQ™ Model (Normative)</h2>
+
+    <ol>
+      <li><strong>Trigger Identification</strong><br>
+        Detection of trigger signals present in a problem.
+      </li>
+      <li><strong>Pattern Recognition</strong><br>
+        Classification of the problem into a defined mathematical pattern.
+      </li>
+      <li><strong>Strategy Execution</strong><br>
+        Application of the standard strategy associated with the pattern.
+      </li>
+    </ol>
+
+    <p>
+      This model is deterministic, explainable, and auditable.
+    </p>
+  </section>
+
+  <section id="taxonomy">
+    <h2>4. Pattern Taxonomy (Normative)</h2>
+
+    <p>Each PatternIQ™ pattern SHALL include:</p>
+    <ul>
+      <li>Pattern Code</li>
+      <li>Pattern Name</li>
+      <li>Trigger Signals (Human-readable)</li>
+      <li>Optional Trigger Expressions (Machine-readable)</li>
+      <li>Pattern Description</li>
+      <li>Standard Strategy</li>
+      <li>Transfer Domains</li>
+    </ul>
+
+    <h3>Example Pattern Definition</h3>
+
+    <p><strong>Pattern Code:</strong> NUM-ABS-01<br>
+       <strong>Pattern Name:</strong> Absolute Difference
+    </p>
+
+    <p><strong>Trigger Signals:</strong></p>
+    <ul>
+      <li>Words such as “absolute” and “difference”</li>
+      <li>Two numerical values</li>
+    </ul>
+
+    <p><strong>Pattern Description:</strong><br>
+      Absolute difference problems measure the distance between two values on a number line
+      and always produce a non-negative result.
+    </p>
+
+    <p><strong>Standard Strategy:</strong><br>
+      Subtract the two values and take the absolute value of the result.
+    </p>
+
+    <p><strong>Transfer Domains:</strong><br>
+      Number line reasoning, distance problems, introductory statistics.
+    </p>
+  </section>
+
+  <section id="metrics">
+    <h2>5. Measurement and Metrics (Normative)</h2>
+
+    <ul>
+      <li>Pattern Recognition Accuracy</li>
+      <li>Time to Strategy Selection</li>
+      <li>Strategy Execution Accuracy</li>
+      <li>Transfer Success Rate</li>
+    </ul>
+
+    <p>
+      Metrics MAY be aggregated at the student, classroom, school, or district level.
+    </p>
+  </section>
+
+  <section id="alignment">
+    <h2>6. Alignment to Educational Standards (Informative)</h2>
+
+    <ul>
+      <li><strong>Common Core Mathematical Practice #7:</strong> Look for and make use of structure</li>
+      <li><strong>NCTM Process Standards:</strong> Reasoning and proof; problem solving</li>
+      <li><strong>PISA Mathematical Literacy:</strong> Formulate, employ, and interpret mathematics</li>
+    </ul>
+
+    <p>
+      PatternIQ™ operationalizes these standards by explicitly teaching recognition
+      of structure prior to computation.
+    </p>
+  </section>
+
+  <section id="implementation">
+    <h2>7. Implementation Guidance (Informative)</h2>
+
+    <h3>UI Presentation (Recommended)</h3>
+    <ul>
+      <li><strong>Trigger Signals:</strong> What to notice first</li>
+      <li><strong>Pattern Recognized:</strong> What structure is present</li>
+      <li><strong>Standard Strategy:</strong> What method applies</li>
+    </ul>
+
+    <h3>Data Model (Recommended)</h3>
+    <ul>
+      <li>pattern_code</li>
+      <li>trigger_signals</li>
+      <li>pattern_description</li>
+      <li>standard_strategy</li>
+      <li>transfer_domains</li>
+    </ul>
+  </section>
+
+  <section id="versioning">
+    <h2>8. Versioning and Governance (Normative)</h2>
+
+    <ul>
+      <li><strong>Major:</strong> Breaking conceptual changes</li>
+      <li><strong>Minor:</strong> Backward-compatible additions</li>
+      <li><strong>Patch:</strong> Clarifications or corrections</li>
+    </ul>
+
+    <p>
+      Archived versions SHALL remain publicly accessible.
+    </p>
+  </section>
+
+  <section id="conformance">
+    <h2>9. Conformance</h2>
+
+    <p>
+      An implementation MAY claim conformance with PatternIQ™ Core Specification v1.0 if it:
+    </p>
+    <ul>
+      <li>Implements the Trigger → Pattern → Strategy model</li>
+      <li>Uses defined pattern codes consistently</li>
+      <li>Provides human-readable trigger signals</li>
+      <li>Applies deterministic strategies per pattern</li>
+    </ul>
+  </section>
+
+  <section id="non-goals">
+    <h2>10. Non-Goals</h2>
+    <ul>
+      <li>Replacing existing academic standards</li>
+      <li>Requiring machine learning or AI</li>
+      <li>Mandating specific instructional materials</li>
+    </ul>
+  </section>
+
+  <section id="appendix">
+    <h2>Appendix A: Public Versioning Structure</h2>
+    <ul>
+      <li>/patterniq/spec/v1.0</li>
+      <li>/patterniq/spec/v1.1</li>
+      <li>/patterniq/spec/archive</li>
+    </ul>
+  </section>
+
+  <footer>
+    <hr>
+    <p>© 2025 MathCelebrity, Inc. All rights reserved.</p>
+    <p>Cite as:
+PatternIQ™ Core Specification v1.0, MathCelebrity, Inc. (2025)</p>
+  </footer>
+
+</article>
+
+</body>
+</html>
