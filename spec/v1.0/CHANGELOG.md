@@ -30,6 +30,9 @@ Changes are categorized to clearly indicate compatibility, intent, and impact.
 - This version establishes the foundational PatternIQ™ framework.
 - No prior public versions exist.
 
+### Editorial
+- 2026-12-27: The publisher name now reads MathCelebrity LLC. The specification text did not change.
+
 ---
 
 ## [1.1] — Planned (Non-Breaking)

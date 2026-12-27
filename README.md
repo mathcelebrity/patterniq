@@ -29,10 +29,13 @@ Example, from the specification:
 
 MathCelebrity publishes its own automated tests of PatternIQ™ rules in [math-verification](https://github.com/mathcelebrity/math-verification).
 
-## Use and citation
+## Research and citation
+
+- **The specification:** use the details in [CITATION.cff](CITATION.cff), or "Cite this repository" in the About box on GitHub. Short form: PatternIQ™ Core Specification v1.0, MathCelebrity LLC (2025)
+- **The white paper** is a separate document: Sevcik, Don. (2026). *PatternIQ™: A Deterministic Framework for Explainable Mathematical Pattern Recognition* (Version 1.0, Technical White Paper No. PIQ-WP-2026-01). MathCelebrity. [Read it](https://www.mathcelebrity.com/research/patterniq-white-paper.php). It has not been peer reviewed.
+
+## Use
 
 The specification text is public for reference and citation. Implementing it in software or curriculum may require licensing; see the [governance policy](https://mathcelebrity.github.io/patterniq/spec/v1.0/governance.html).
-
-Cite as: PatternIQ™ Core Specification v1.0, MathCelebrity, Inc. (2025)
 
 © MathCelebrity®. PatternIQ™ is a trademark of MathCelebrity®.

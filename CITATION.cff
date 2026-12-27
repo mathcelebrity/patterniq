@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the PatternIQ Core Specification when you refer to the framework."
+title: "PatternIQ™ Core Specification"
+authors:
+  - name: "MathCelebrity LLC"
+url: "https://mathcelebrity.github.io/patterniq/spec/v1.0/"
+repository: "https://github.com/mathcelebrity/patterniq"
+abstract: "A deterministic framework for identifying mathematical patterns and applying standard problem-solving strategies."
+keywords:
+  - mathematical-pattern-recognition
+  - deterministic-reasoning
+  - education
+  - explainability
+version: "1.0"
+date-released: "2025-12-19"
+preferred-citation:
+  type: report
+  title: "PatternIQ™ Core Specification v1.0"
+  authors:
+    - name: "MathCelebrity LLC"
+  url: "https://mathcelebrity.github.io/patterniq/spec/v1.0/"
+  year: 2025
+  month: 12
